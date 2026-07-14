@@ -658,7 +658,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     padding: 30px 28px;
     z-index: 39;
   }
-  .mobile-nav ul { list-style: none; margin: 0; padding: 0; }
+  .mobile-nav ul { list-style: none; margin: 0; padding: 0; background-color: #11143F !important; }
   .mobile-nav a {
     display: block;
     padding: 16px 0;
